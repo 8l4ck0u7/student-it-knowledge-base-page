@@ -1,11 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="stylesheet" href="../styles.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>GIT</title>
 </head>
 <body>
+<h1>git cheatsheet</h1>
+  <p>
+      <nav aria-label="Nawigacja">
+      Ściągi z przedmiotów infromatycznych
+      <ul class="bash-list">
+      <li><strong><a href=../index.html>Powrót do strony głównej</a></strong></li>
+      <li><strong><a href=../pages/bash.html>BASH</a></strong></li>
+      <li><strong><a href=../pages/dotnet-cli.html>PRG1 — narzędzia .NET</a></strong></li>
+      </ul>
+      </nav>
+  </p>
+
+<table class="command-table">
+  <caption>Lista komend git</caption>
+  <thead>
+    <tr>
+      <th>Polecenie</th>
+      <th>Przykład użycia</th>
+      <th>Opis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>git clone</td>
+      <td><code>git clone &lt;URL&gt;</code></td>
+      <td>Pobranie repozytorium i utworzenie lokalnego katalogu.</td>
+    </tr>
+    <tr>
+      <td>git status</td>
+      <td><code>git status</code></td>
+      <td>Sprawdzenie gałęzi oraz plików zmienionych i przygotowanych.</td>
+    </tr>
+    <tr>
+      <td>git add</td>
+      <td><code>git add docs/warp/git.md</code></td>
+      <td>Dodanie konkretnego pliku do obszaru staging.</td>
+    </tr>
+    <tr>
+      <td>git commit</td>
+      <td><code>git commit -m "docs: add Git cheatsheet"</code></td>
+      <td>Zapis przygotowanych zmian z czytelnym komunikatem.</td>
+    </tr>
+    <tr>
+      <td>git push</td>
+      <td><code>git push -u origin feature/git-cheatsheet</code></td>
+      <td>Publikacja nowej gałęzi i ustawienie śledzenia.</td>
+    </tr>
+    <tr>
+      <td>git pull</td>
+      <td><code>git pull --ff-only origin main</code></td>
+      <td>Pobranie zmian bez tworzenia nieoczekiwanego merge commita.</td>
+    </tr>
+    <tr>
+      <td>git fetch</td>
+      <td><code>git fetch origin</code></td>
+      <td>Pobranie informacji o zmianach bez modyfikowania plików roboczych.</td>
+    </tr>
+    <tr>
+      <td>git branch</td>
+      <td><code>git branch</code></td>
+      <td>Wyświetlenie lokalnych gałęzi i oznaczenie aktywnej.</td>
+    </tr>
+    <tr>
+      <td>git switch</td>
+      <td><code>git switch -c feature/nazwa</code></td>
+      <td>Utworzenie gałęzi roboczej i przełączenie na nią.</td>
+    </tr>
+    <tr>
+      <td>git log</td>
+      <td><code>git log --oneline -5</code></td>
+      <td>Skrócony podgląd pięciu ostatnich commitów.</td>
+    </tr>
+  </tbody>
+</table>
+<a href="https://git-scm.com/docs">Oficjalna dokumentacja git</a>
+<a href="../docs/warp/git.md">Oryginalny plik .md</a>
     
 </body>
 </html>
