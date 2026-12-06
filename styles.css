@@ -126,3 +126,11 @@ border-radius: 12px;
     justify-content: center;
     text-align: center;
 }
+
+.indexfooter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
