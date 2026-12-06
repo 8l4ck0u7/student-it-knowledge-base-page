@@ -1,9 +1,9 @@
 :root {
-  --page: #0f172a;
-  --surface: #172033;
+  --page: #181818;
+  --surface: #2b2d33;
   --text: #e5edf7;
   --muted: #a8b3c7;
-  --accent: #5eead4;
+  --accent: #f73b3b;
   --line: #334155;
 }
 
@@ -51,7 +51,7 @@ a:focus-visible {
 .command-table {
   width: 100%;
   background: var(--surface);
-  border: 2px solid #5eead4;
+  border: 2px solid #f83e3e;
   border-radius: 20px;
 
 }
